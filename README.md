@@ -1,0 +1,1 @@
+Create a separate public repository named scientific-portfolio. Upload index.html and .nojekyll. Settings > Pages > Deploy from a branch > main > /(root) > Save. Review publication status and approve a public CV without private phone number before adding it. No confidential project information.
