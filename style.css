@@ -1,1 +1,20 @@
 *{box-sizing:border-box}body{margin:0;background:#f8f6f0;color:#17333b;font:16px/1.65 system-ui,sans-serif}a{color:#23665e;text-underline-offset:4px}header{border-bottom:1px solid #dcded6}nav,main,footer{max-width:1160px;margin:auto;padding:24px 32px}nav{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}nav a{text-decoration:none;color:#17333b}nav .links{display:flex;gap:19px;flex-wrap:wrap;font-size:14px}nav a[aria-current]{color:#23665e;border-bottom:2px solid #23665e}.brand{font-weight:750;letter-spacing:.08em}main{min-height:75vh;padding-top:56px;padding-bottom:65px}h1,h2,h3,p{margin-top:0}h1{font:normal clamp(48px,7vw,86px)/1.02 Georgia,serif;letter-spacing:-.045em;margin-bottom:24px}h2{font:normal 35px/1.2 Georgia,serif}h3{font-size:20px;line-height:1.35}.eyebrow{font-size:11px;letter-spacing:.17em;text-transform:uppercase;font-weight:700;color:#23665e}.hero{display:grid;grid-template-columns:1.25fr 1fr;gap:65px;align-items:center}.portrait{width:100%;display:block;aspect-ratio:4/5;object-fit:cover;border-radius:4px}.lead{font-size:24px;line-height:1.4}.muted{color:#566a6c}.button{display:inline-block;background:#17333b;color:white;padding:12px 20px;text-decoration:none;border-radius:4px;margin:6px 10px 6px 0}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.card{padding:26px;border:1px solid #dcded6;background:#fffefa;border-radius:5px}.card a{font-weight:600}.pub{padding:20px 0;border-bottom:1px solid #dcded6}.pub p{margin-bottom:5px}.tags span{display:inline-block;background:#e6eee8;padding:5px 10px;margin:4px;border-radius:4px}.timeline{border-left:2px solid #8eaaa0;padding-left:22px}.timeline h3{margin-bottom:3px}section{margin-top:40px}footer{border-top:1px solid #dcded6;color:#566a6c;font-size:13px}iframe{width:100%;height:900px;border:1px solid #dcded6}a:focus-visible{outline:2px solid #23665e;outline-offset:4px}@media(max-width:720px){nav,main,footer{padding:20px}.hero,.grid{grid-template-columns:1fr}.hero{gap:25px}.portrait{max-width:420px;aspect-ratio:1}.links{gap:12px!important}iframe{height:650px}}
+.thesis-projects {
+  margin-top: 56px;
+  padding-top: 30px;
+  border-top: 1px solid #dcded6;
+}
+.thesis-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  border-top: 3px solid #23665e;
+}
+.thesis-card .eyebrow {
+  font-size: 13px;
+  letter-spacing: .08em;
+}
+.thesis-card .button {
+  margin-top: auto;
+  margin-bottom: 12px;
+}
