@@ -70,11 +70,48 @@
   border: 1px solid #dcded6;
   border-radius: 5px;
 }
-.about-portrait {
-  display: block;
-  width: 100%;
-  height: auto;
+.research-path {
+  padding: 1.15rem;
+  background: #e6eee8;
   border-radius: 4px;
+}
+.research-path ol {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.research-path li {
+  position: relative;
+  padding: 0 0 1.1rem 1.2rem;
+}
+.research-path li:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  top: .65rem;
+  bottom: -.65rem;
+  left: .25rem;
+  border-left: 1px solid #8eaaa0;
+}
+.research-path li::before {
+  content: "";
+  position: absolute;
+  z-index: 1;
+  top: .48rem;
+  left: 0;
+  width: .56rem;
+  height: .56rem;
+  border-radius: 50%;
+  background: #23665e;
+}
+.research-path li:last-child {
+  padding-bottom: 0;
+}
+.research-path a {
+  font-weight: 700;
+}
+.research-path p {
+  margin: .2rem 0 0;
+  font-size: .9rem;
 }
 .about-profile h2 {
   font-size: 1.5rem;
